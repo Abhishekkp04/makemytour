@@ -1,0 +1,14 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2025-11-21T22:00:02.615+05:30  INFO 14548 --- [makemytrip] [           main] c.m.makemytrip.MakemytripApplication     : Starting MakemytripApplication v0.0.1-SNAPSHOT using Java 17.0.17 with PID 14548 (C:\Users\abhis\Downloads\make-my-trip-clone-springboot-main\make-my-trip-clone-springboot-main\target\makemytrip-0.0.1-SNAPSHOT.jar started by abhis in C:\Users\abhis\Downloads\make-my-trip-clone-springboot-main\make-my-trip-clone-springboot-main)
+2025-11-21T22:00:02.621+05:30  INFO 14548 --- [makemytrip] [           main] c.m.makemytrip.MakemytripApplication     : No active profile set, falling back to 1 default profile: "default"
+2025-11-21T22:00:04.340+05:30  INFO 14548 --- [makemytrip] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-11-21T22:00:04.474+05:30  INFO 14548 --- [makemytrip] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 114 ms. Found 3 MongoDB repository interfaces.
